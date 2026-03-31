@@ -1,0 +1,36 @@
+# ── Java / Maven ──────────────────────────────
+bytehop/target/
+*.jar
+*.war
+*.class
+
+# ── IntelliJ ──────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ── Next.js / Node ────────────────────────────
+bytehop_Frontend/node_modules/
+bytehop_Frontend/.next/
+bytehop_Frontend/out/
+bytehop_Frontend/.env
+bytehop_Frontend/.env.local
+
+# ── Mac system files ──────────────────────────
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# ── Logs ──────────────────────────────────────
+*.log
+logs/
+
+# ── Temp uploads ──────────────────────────────
+bytehop-uploads/
+
+# ── Environment ───────────────────────────────
+.env
+.env.local
+
